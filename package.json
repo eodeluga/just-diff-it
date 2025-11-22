@@ -1,0 +1,58 @@
+{
+  "name": "just-diff-it",
+  "displayName": "Just Diff It",
+  "description": "Paste a unified diff from clipboard and apply it to the current file.",
+  "version": "0.0.1",
+  "publisher": "eodeluga",
+  "license": "MIT",
+  "author": "Eugene Odeluga <eodeluga@users.noreply.github.com> (https://github.com/eodeluga)",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/eodeluga/just-diff-it"
+  },
+  "keywords": [
+    "diff",
+    "patch",
+    "unified-diff",
+    "apply-diff",
+    "paste-diff",
+    "git-diff",
+    "code-edit",
+    "editor",
+    "vscode",
+    "vscode-extension"
+  ],
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "main": "./dist/extension.js",
+  "activationEvents": [
+    "onCommand:justDiff.apply"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "command": "justDiff.apply",
+        "title": "Just Diff It",
+        "category": "Just Diff It"
+      }
+    ],
+    "keybindings": [
+      {
+        "command": "justDiff.apply",
+        "key": "ctrl+shift+v",
+        "mac": "cmd+shift+v",
+        "when": "editorTextFocus"
+      }
+    ]
+  },
+  "scripts": {
+    "build": "bunx tsc -p ./",
+    "watch": "bunx tsc -p ./ -w"
+  },
+  "packageManager": "bun@1.1.0",
+  "devDependencies": {
+    "@types/vscode": "^1.80.0",
+    "typescript": "^5.2.0"
+  }
+}

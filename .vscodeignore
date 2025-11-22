@@ -1,0 +1,9 @@
+.vscode/
+.git/
+.gitignore
+src/**
+node_modules/**
+npm-debug.log
+tsconfig.json
+**/*.map
+**/*.ts
